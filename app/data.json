@@ -1,0 +1,27 @@
+[
+  {
+    "category": "Reaction",
+    "score": 80,
+    "icon": "/icon-reaction.svg",
+    "color": "text-lightred bg-lightred/6"
+
+  },
+  {
+    "category": "Memory",
+    "score": 92,
+    "icon": "/icon-memory.svg",
+    "color": "text-orangey bg-orangey/6"
+  },
+  {
+    "category": "Verbal",
+    "score": 61,
+    "icon": "/icon-verbal.svg",
+    "color": "text-greenteal bg-greenteal/6"
+  },
+  {
+    "category": "Visual",
+    "score": 72,
+    "icon": "/icon-visual.svg",
+    "color": "text-cobaltblue bg-cobaltblue/6"
+  }
+]
